@@ -12,7 +12,7 @@ export const COMPANY = {
   facebook: "https://facebook.com/futexenergyph",
   facebookHandle: "facebook.com/futexenergyph",
   facebookName: "FUTEX Energy Solutions",
-  messenger: "https://msng.link/o?Futexenergyph=fm",
+  messenger: "https://m.me/futexenergyph",
   messengerName: "Futex Facebook Messenger",
   // Main office & showroom (walk-in).
   mainOffice: "2246 Dimasalang St., Sampaloc, Manila — Unit 01",
