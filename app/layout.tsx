@@ -5,7 +5,32 @@ import { Toaster } from "@/components/ui/sonner";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
+const OG_DESCRIPTION =
+  "EV Charging · Solar Energy · Smart Energy Systems. DOE-accredited EV charger installer for homes, condominiums and businesses across the Philippines.";
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://futexenergysolutions.com"),
+  openGraph: {
+    type: "website",
+    url: "https://futexenergysolutions.com",
+    siteName: "FUTEX Energy",
+    title: "FUTEX Energy — Future-Ready Power Solutions",
+    description: OG_DESCRIPTION,
+    images: [
+      {
+        url: "/images/og-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "FUTEX Energy — Future-Ready Power Solutions",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "FUTEX Energy — Future-Ready Power Solutions",
+    description: OG_DESCRIPTION,
+    images: ["/images/og-banner.jpg"],
+  },
   title: {
     default: "FUTEX Energy Solution — Future-Ready Power Solutions",
     template: "%s · FUTEX Energy Solution",
