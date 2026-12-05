@@ -74,7 +74,7 @@ export const KEY_FEATURES = [
     desc: "Real-time monitoring & charging management via the Futex Smart App.",
   },
   {
-    title: "Cybertruck-Style Enclosure",
+    title: "Full Metal Futex Premium Enclosure",
     desc: "Sleek, durable design that protects your charger.",
   },
 ];
