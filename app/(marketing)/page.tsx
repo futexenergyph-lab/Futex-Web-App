@@ -38,7 +38,7 @@ const HERO_BADGES = [
 const FEATURE_IMAGES = [
   "/images/home/feat-protection.jpg",
   "/images/home/feat-app.jpg",
-  "/images/home/feat-enclosure.jpg",
+  "/images/home/feat-enclosure.webp",
 ];
 
 const PACKAGE_TICKS = [
