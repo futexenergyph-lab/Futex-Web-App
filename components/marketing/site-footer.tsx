@@ -15,20 +15,18 @@ export function SiteFooter() {
       <div className="container grid gap-10 py-12 md:grid-cols-4">
         <div className="md:col-span-2">
           <div className="flex items-center gap-2.5">
-            <span className="rounded-lg bg-white p-1">
-              <Image
-                src="/images/logo-mark.png"
-                alt="FUTEX"
-                width={64}
-                height={64}
-                className="h-10 w-10 object-contain"
-              />
-            </span>
-            <span className="leading-tight">
-              <span className="block text-base font-bold text-white">
-                FUTEX ENERGY
+            <Image
+              src="/images/logo-mark-white-bolt.png"
+              alt="FUTEX"
+              width={1088}
+              height={940}
+              className="h-11 w-auto object-contain"
+            />
+            <span className="leading-none">
+              <span className="block text-2xl font-bold tracking-wide text-white">
+                FUTEX
               </span>
-              <span className="block text-[10px] text-white/50">
+              <span className="mt-0.5 block text-[10px] font-medium text-white/70">
                 Future-Ready Power Solutions
               </span>
             </span>

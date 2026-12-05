@@ -20,20 +20,19 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-white/10 bg-[#0b1830]/95 text-white backdrop-blur">
       <div className="container flex h-16 items-center justify-between">
         <Link href="/" className="flex items-center gap-2.5">
-          <span className="rounded-lg bg-white p-1">
-            <Image
-              src="/images/logo-mark.png"
-              alt="FUTEX"
-              width={64}
-              height={64}
-              className="h-9 w-9 object-contain"
-            />
-          </span>
-          <span className="leading-tight">
-            <span className="block text-[15px] font-bold tracking-wide">
-              FUTEX ENERGY
+          <Image
+            src="/images/logo-mark-white-bolt.png"
+            alt="FUTEX"
+            width={1088}
+            height={940}
+            className="h-10 w-auto object-contain"
+            priority
+          />
+          <span className="leading-none">
+            <span className="block text-2xl font-bold tracking-wide">
+              FUTEX
             </span>
-            <span className="block text-[10px] text-white/60">
+            <span className="mt-0.5 block text-[10px] font-medium text-white/80">
               Future-Ready Power Solutions
             </span>
           </span>
