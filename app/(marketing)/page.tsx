@@ -12,6 +12,7 @@ import {
   HardHat,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { SolarProjects } from "@/components/marketing/solar-projects";
 import {
   COMPANY,
   ACCREDITATION,
@@ -56,23 +57,6 @@ const EV_CLIENTS = [
   { img: "client-cj-oftana", name: "CJ Oftana", brand: "BYD" },
   { img: "client-john-prats", name: "John Prats", brand: "DongFeng" },
   { img: "client-muhlach", name: "Muhlach Family", brand: "Denza · Pan de Muhlach" },
-];
-
-const SOLAR_PHOTOS = [
-  { img: "solar-1", place: "Marikina City" },
-  { img: "solar-2", place: "Nasugbu, Batangas" },
-  { img: "solar-3", place: "Caloocan City" },
-  { img: "solar-4", place: "Binangonan, Rizal" },
-];
-
-const SOLAR_LOCATIONS = [
-  "Marikina City",
-  "Nasugbu, Batangas",
-  "Caloocan City",
-  "Mendez, Cavite",
-  "Ayala Alabang",
-  "Binangonan, Rizal",
-  "Calamba, Laguna",
 ];
 
 const DOE_ROWS = [
@@ -432,28 +416,7 @@ export default function HomePage() {
             Completed hybrid solar + battery systems — Seraphim panels, Sungrow
             hybrid inverters, LiFePO4 storage.
           </p>
-          <div className="mt-8 grid grid-cols-2 gap-4 md:grid-cols-4">
-            {SOLAR_PHOTOS.map((s) => (
-              <Image
-                key={s.img}
-                src={`/images/home/${s.img}.jpg`}
-                alt={`Rooftop solar panel installation — ${s.place}`}
-                width={972}
-                height={1728}
-                className="aspect-[3/4] w-full rounded-xl object-cover"
-              />
-            ))}
-          </div>
-          <div className="mt-5 flex flex-wrap gap-2">
-            {SOLAR_LOCATIONS.map((l) => (
-              <span
-                key={l}
-                className="rounded-full border border-[#35d06a]/40 bg-[#35d06a]/15 px-3.5 py-1 text-xs font-semibold text-[#7ee0a0]"
-              >
-                {l}
-              </span>
-            ))}
-          </div>
+          <SolarProjects />
         </div>
       </section>
 
