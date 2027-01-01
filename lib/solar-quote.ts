@@ -146,7 +146,7 @@ function buildPackage(s: PackageSpec): SolarQuoteData {
             checked: true,
           },
         ],
-        details: "Warranty: 5/10/15 Years (Depends on Brand)",
+        details: "Warranty: 10 years",
       },
       {
         key: "battery",
@@ -163,7 +163,7 @@ function buildPackage(s: PackageSpec): SolarQuoteData {
             checked: true,
           },
         ],
-        details: `Total Capacity: ${s.batteryCapacity}\nDimensions: 753 mm × 600 mm × 300 mm\nWarranty: 5/7/10 years (Depends on Brand)`,
+        details: `Total Capacity: ${s.batteryCapacity}\nDimensions: 753 mm × 600 mm × 300 mm\nWarranty: 10 years`,
       },
       {
         key: "accessories",
