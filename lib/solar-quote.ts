@@ -213,8 +213,8 @@ export const SOLAR_PACKAGE_PRESETS: SolarPackagePreset[] = [
     build: () =>
       buildPackage({
         packageName: "6kw + 214ah Battery Hybrid",
-        netPrice: 435000,
-        discountedPrice: 380000,
+        netPrice: 450000,
+        discountedPrice: 395000,
         panelQty: 10,
         inverterKw: 6,
         battery: "214AH 10kWh battery",
@@ -238,8 +238,8 @@ export const SOLAR_PACKAGE_PRESETS: SolarPackagePreset[] = [
     build: () =>
       buildPackage({
         packageName: "6kw + 314ah Battery Hybrid",
-        netPrice: 465000,
-        discountedPrice: 420000,
+        netPrice: 480000,
+        discountedPrice: 435000,
         panelQty: 10,
         inverterKw: 6,
         battery: "314AH 16kWh battery",
@@ -263,8 +263,8 @@ export const SOLAR_PACKAGE_PRESETS: SolarPackagePreset[] = [
     build: () =>
       buildPackage({
         packageName: "8kw + 214ah Battery Hybrid",
-        netPrice: 500000,
-        discountedPrice: 460000,
+        netPrice: 515000,
+        discountedPrice: 475000,
         panelQty: 14,
         inverterKw: 8,
         battery: "214AH 10kWh battery",
@@ -288,8 +288,8 @@ export const SOLAR_PACKAGE_PRESETS: SolarPackagePreset[] = [
     build: () =>
       buildPackage({
         packageName: "8kw + 314ah Battery Hybrid",
-        netPrice: 515000,
-        discountedPrice: 490000,
+        netPrice: 530000,
+        discountedPrice: 505000,
         panelQty: 14,
         inverterKw: 8,
         battery: "314AH 16kWh battery",
@@ -313,8 +313,8 @@ export const SOLAR_PACKAGE_PRESETS: SolarPackagePreset[] = [
     build: () =>
       buildPackage({
         packageName: "10kw + 314ah Battery Hybrid",
-        netPrice: 595000,
-        discountedPrice: 530000,
+        netPrice: 610000,
+        discountedPrice: 545000,
         panelQty: 17,
         inverterKw: 10,
         battery: "314AH 16kWh battery",
@@ -340,8 +340,8 @@ export const SOLAR_PACKAGE_PRESETS: SolarPackagePreset[] = [
     build: () =>
       buildPackage({
         packageName: "12kwh + 314ah Battery Hybrid",
-        netPrice: 620000,
-        discountedPrice: 585000,
+        netPrice: 635000,
+        discountedPrice: 600000,
         panelQty: 20,
         inverterKw: 12,
         battery: "314AH 16kWh battery",
@@ -368,8 +368,8 @@ export const SOLAR_PACKAGE_PRESETS: SolarPackagePreset[] = [
     build: () =>
       buildPackage({
         packageName: "12kwh + 628ah Battery Hybrid",
-        netPrice: 780000,
-        discountedPrice: 725000,
+        netPrice: 795000,
+        discountedPrice: 740000,
         panelQty: 20,
         inverterKw: 12,
         battery: "2 pcs 314AH 16kWh battery",
@@ -397,8 +397,8 @@ export const SOLAR_PACKAGE_PRESETS: SolarPackagePreset[] = [
     build: () =>
       buildPackage({
         packageName: "16kw + 628ah Battery Hybrid",
-        netPrice: 875000,
-        discountedPrice: 775000,
+        netPrice: 890000,
+        discountedPrice: 790000,
         panelQty: 28,
         inverterKw: 16,
         battery: "2 pcs 314AH 16kWh battery",
