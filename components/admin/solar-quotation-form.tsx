@@ -413,7 +413,7 @@ export function SolarQuotationForm({
                 rows={2}
                 value={p.inclusion}
                 onChange={(e) => setProduct(pi, { inclusion: e.target.value })}
-                placeholder="e.g. 16 pcs 620 watt"
+                placeholder="e.g. 14 pcs 630 watt"
               />
             </div>
 

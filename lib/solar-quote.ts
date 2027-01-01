@@ -62,7 +62,7 @@ interface PackageSpec {
   packageName: string;
   netPrice: number;
   discountedPrice: number;
-  /** Number of 620W bi-facial panels. */
+  /** Number of 630W bi-facial panels. */
   panelQty: number;
   /** Inverter size in kW. */
   inverterKw: number;
@@ -117,17 +117,17 @@ function buildPackage(s: PackageSpec): SolarQuoteData {
         title: "SOLAR PANEL",
         brandOptions: PANEL_BRANDS,
         brand: DEFAULT_PANEL_BRAND,
-        inclusion: `${s.panelQty} pcs 620 watt`,
+        inclusion: `${s.panelQty} pcs 630 watt`,
         materials: [
           {
-            name: "620 Watt Bi-Facial Solar Panel",
+            name: "630 Watt Bi-Facial Solar Panel",
             unit: "pcs",
             qty: s.panelQty,
             checked: true,
           },
         ],
         details: `Bi-Facial Solar Panels\nTotal wattage: ${(
-          s.panelQty * 620
+          s.panelQty * 630
         ).toLocaleString("en-US")} watts\nDimensions: 2383 mm × 1302 mm × 30-35 mm\n${
           s.panelWarranty ?? DEFAULT_PANEL_WARRANTY
         }`,
